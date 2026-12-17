@@ -269,7 +269,6 @@ hexagons_with_travel_time_to_centre
 hexagons_with_travel_time_to_centre.explore(
     column="travel_time",
     cmap="YlOrBr",
-    tiles="CartoDB.Positron",
 )
 ```
 
@@ -314,7 +313,6 @@ hexagons_with_median_travel_times = (
 hexagons_with_median_travel_times.explore(
     column="travel_time",
     cmap="YlOrBr",
-    tiles="CartoDB.Positron",
 )
 ```
 

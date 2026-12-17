@@ -252,7 +252,6 @@ detailed_routes_map = (
     .explore(
         tooltip=["trip", "option", "segment", "mode", "travel time (min)", "distance"],
         column="mode",
-        tiles="CartoDB.Positron",
         style_kwds={
             "weight": 3,
             "opacity": 0.8,
